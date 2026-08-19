@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="中哲背诵">
+<meta name="theme-color" content="#4a3f8f">
+<title>南大中哲考研助手</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="topbar-title">南大中哲考研助手</div>
+    <div id="topbar-sub">AI 教材分析 · 考点整理 · 背诵记忆</div>
+  </header>
+  <main id="view">
+    <section id="tab-review" class="tabview"></section>
+    <section id="tab-analyze" class="tabview"></section>
+    <section id="tab-tree" class="tabview"></section>
+    <section id="tab-quiz" class="tabview"></section>
+    <section id="tab-ask" class="tabview"></section>
+    <section id="tab-exams" class="tabview"></section>
+    <section id="tab-stats" class="tabview"></section>
+  </main>
+  <nav id="tabbar">
+    <button class="tab active" data-tab="review"><span class="tab-ico">📖</span><span>复习</span></button>
+    <button class="tab" data-tab="analyze"><span class="tab-ico">🤖</span><span>分析</span></button>
+    <button class="tab" data-tab="tree"><span class="tab-ico">🌳</span><span>框架</span></button>
+    <button class="tab" data-tab="quiz"><span class="tab-ico">✏️</span><span>自测</span></button>
+    <button class="tab" data-tab="ask"><span class="tab-ico">💬</span><span>问答</span></button>
+    <button class="tab" data-tab="exams"><span class="tab-ico">📊</span><span>真题</span></button>
+    <button class="tab" data-tab="stats"><span class="tab-ico">🔥</span><span>打卡</span></button>
+  </nav>
+</div>
+
+<div id="modal-mask" class="mask" style="display:none" onclick="if(event.target===this)App.closeModal()">
+  <div id="modal-box" class="modal-box"></div>
+</div>
+
+<input type="file" id="import-file" accept=".json" style="display:none">
+<input type="file" id="text-file" accept=".txt,.md,.text,text/plain,application/json" style="display:none">
+
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/analyze.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/ask.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
