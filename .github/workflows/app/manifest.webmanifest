@@ -1,0 +1,14 @@
+{
+  "name": "南大中哲考研助手",
+  "short_name": "中哲背诵",
+  "description": "AI 教材分析 · 考点整理 · 间隔重复背诵记忆",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f3fa",
+  "theme_color": "#4a3f8f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
